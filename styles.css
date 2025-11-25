@@ -1,0 +1,126 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden; /* Ensure no scroll bars on body */
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    max-width: 600px;
+    width: 90%;
+    box-sizing: border-box;
+    text-align: center;
+    overflow: auto; /* Enable scrolling within container */
+    max-height: 100vh; /* Ensure container fits within viewport */
+}
+
+h1 {
+    margin-top: 0;
+    font-size: 26px;
+    color: #00796b;
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #00796b;
+}
+
+textarea, input {
+    width: 100%;
+    padding: 12px;
+    margin: 5px 0 10px 0;
+    border: 1px solid #b0bec5;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 16px;
+    transition: border-color 0.3s;
+    resize: vertical;
+}
+
+textarea:focus, input:focus {
+    border-color: #00796b;
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #00796b;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #004d40;
+}
+
+.small-button {
+    width: auto;
+    padding: 5px 10px;
+    background-color: #00796b;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-left: 10px;
+    display: inline-block;
+    float: right;
+    margin-top: -10px; /* Adjust position relative to label */
+}
+
+.small-button:hover {
+    background-color: #004d40;
+}
+
+#jsonInput {
+    height: 300px; /* Fixed height for JSON editor */
+    border: 1px solid #b0bec5; /* Add border to match textareas */
+    border-radius: 6px; /* Match border radius */
+    overflow: hidden;
+}
+
+.editor-container {
+    position: relative;
+}
+
+.path-container {
+    position: relative;
+}
+
+#output {
+    height: 150px;
+    background-color: #f1f8e9;
+    color: #004d40;
+    resize: vertical;
+}
+
+.small-label {
+    /* display: inline-block; */
+    float: left;
+    margin-left: 10px;
+    font-weight: normal;
+}
+
+#elementNum {
+    float: left;
+    margin-left: 10px;
+    margin-top: 10px;
+    font-weight: bold;
+}

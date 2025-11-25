@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domain WHOIS Lookup</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .container {
+            max-width: 800px;
+        }
+
+        #urlInput {
+            height: 150px;
+            font-family: 'Courier New', monospace;
+        }
+
+        #results {
+            margin-top: 20px;
+            text-align: left;
+            overflow-x: auto;
+        }
+
+        #resultsTable {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+        #resultsTable thead {
+            background-color: #00796b;
+            color: white;
+        }
+
+        #resultsTable th {
+            padding: 12px 15px;
+            text-align: left;
+            font-weight: bold;
+            border: 1px solid #ddd;
+        }
+
+        #resultsTable td {
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+        }
+
+        #resultsTable tbody tr {
+            background-color: #f5f5f5;
+        }
+
+        #resultsTable tbody tr:nth-child(even) {
+            background-color: #fafafa;
+        }
+
+        #resultsTable tbody tr:hover {
+            background-color: #e0f2f1;
+        }
+
+        #resultsTable tbody tr.error {
+            background-color: #ffebee;
+        }
+
+        #resultsTable tbody tr.loading {
+            background-color: #fff3e0;
+        }
+
+        .domain-name {
+            font-weight: bold;
+            color: #00796b;
+        }
+
+        .creation-date {
+            color: #424242;
+        }
+
+        .error-message {
+            color: #d32f2f;
+            font-size: 13px;
+        }
+
+        .loading-message {
+            color: #f57c00;
+            font-style: italic;
+            font-size: 13px;
+        }
+
+        #statusBar {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #e0f2f1;
+            border-radius: 6px;
+            text-align: center;
+            color: #00796b;
+            font-weight: bold;
+            display: none;
+        }
+
+        .nav-link {
+            display: inline-block;
+            margin-top: 10px;
+            color: #00796b;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .nav-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Domain WHOIS Lookup</h1>
+        <a href="index.html" class="nav-link">← Back to JSONPath Parser</a>
+
+        <div class="editor-container">
+            <label for="urlInput">Enter URLs (one per line):</label>
+            <textarea id="urlInput" placeholder="Enter URLs here, one per line&#10;Examples:&#10;https://example.com/path&#10;http://www.google.com&#10;github.com"></textarea>
+        </div>
+
+        <button id="queryButton">Query WHOIS Information</button>
+        <button id="clearButton" style="background-color: #757575;">Clear Results</button>
+
+        <div id="statusBar"></div>
+
+        <div id="results">
+            <table id="resultsTable" style="display: none;">
+                <thead>
+                    <tr>
+                        <th>Domain</th>
+                        <th>Creation Date</th>
+                    </tr>
+                </thead>
+                <tbody id="resultsBody">
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="whois.js"></script>
+</body>
+</html>

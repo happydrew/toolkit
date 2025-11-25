@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSONPath Parser</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/ajax/libs/jsoneditor/9.5.6/jsoneditor.min.css">
+</head>
+<body>
+    <div class="container">
+        <h1>JSONPath Parser</h1>
+        <a href="whois.html" style="display: inline-block; margin-bottom: 10px; color: #00796b; text-decoration: none; font-size: 14px;">Go to WHOIS Lookup Tool →</a>
+        <div class="editor-container">
+            <label for="jsonInput">Paste your JSON here:</label>
+            <button id="exampleJsonButton" class="small-button">Insert Example JSON</button>
+            <div id="jsonInput" class="jsoneditor"></div>
+        </div>
+        <button id="formatButton">Format JSON</button>
+        <div class="path-container">
+            <label for="jsonPathInput">Enter JSONPath expression:</label>
+            <button id="exampleJsonPathButton" class="small-button">Insert Example JSONPath</button>
+            <input type="text" id="jsonPathInput" placeholder="Enter JSONPath expression">
+        </div>
+        <button id="parseButton">Parse JSON</button>
+        <label for="output" class="small-label">Parsed result:</label>
+        <label for="elementNum" class="small-label">elementNum:</label>
+        <output id="elementNum"></output>
+        <textarea id="output" placeholder="Parsed result will appear here"></textarea>
+    </div>
+    <script src="js/ajax/libs/jsoneditor/9.5.6/jsoneditor.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jsonpath/1.0.2/jsonpath.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
